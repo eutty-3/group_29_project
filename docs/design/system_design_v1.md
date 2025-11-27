@@ -22,3 +22,6 @@ Group 29 – Local Football League Manager System
 
 ## Recommendation (still under discussion)
 Pending team decision + client feedback.
+## Final chosen Architecture: Microservices
+-independent scaling
+-Clear separation of component
